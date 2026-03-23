@@ -1,16 +1,23 @@
-# React + Vite
+🔐 AuthGuard React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and practical React application demonstrating Protected Routes and Public Routes using the Context API.
 
-Currently, two official plugins are available:
+This project ensures that only authenticated users can access certain pages (like the dashboard), while preventing logged-in users from accessing authentication pages like login or register.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⸻
 
-## React Compiler
+🚀 Features
+	•	🔐 Protected Routes (accessible only when logged in)
+	•	🚫 Public Route Restriction (login/register blocked when authenticated)
+	•	🔄 Authentication state persistence using localStorage
+	•	⚡ Clean and reusable route guard components
+	•	🧠 Context API for global authentication management
+	•	🔁 Automatic redirection based on authentication state
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⸻
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧱 Tech Stack
+	•	React (Vite)
+	•	React Router DOM
+	•	Context API
+	•	JavaScript (ES6+)
